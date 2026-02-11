@@ -1,0 +1,18 @@
+// Frontend configuration
+const config = {
+  // Backend API URL
+  API_BASE_URL: process.env.NEXT_PUBLIC_API_BASE_URL || 'https://backs-alpha.vercel.app/',
+
+  // Timeout for API requests (in milliseconds)
+  REQUEST_TIMEOUT: 30000,
+
+  // Retry settings
+  MAX_RETRIES: 3,
+
+  // Additional headers for API requests
+  API_HEADERS: {
+    'Content-Type': 'application/json',
+  }
+};
+
+export default config;
